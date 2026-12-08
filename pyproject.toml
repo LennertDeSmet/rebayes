@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rebayes"
+version = "0.2.5"
+description = "Probabilistic inference over formal systems, built on PyTorch"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Lennert De Smet" }]
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch",
+    "lightning",
+    "numpy",
+    "einops",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "pytest",
+    "ruff",
+]
+examples = [
+    "matplotlib",
+    "pandas>=3.0.2",
+    "scikit-learn>=1.8.0",
+]
+
+[project.urls]
+Repository = "https://github.com/LennertDeSmet/rebayes"
+
+[tool.hatch.build.targets.wheel]
+packages = ["rebayes"]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[tool.ruff.lint.isort]
+known-first-party = ["rebayes"]
