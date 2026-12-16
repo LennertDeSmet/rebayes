@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "rebayes"
-version = "0.2.5"
+version = "0.2.5.post1"
 description = "Probabilistic inference over formal systems, built on PyTorch"
 readme = "README.md"
 license = "Apache-2.0"
@@ -13,6 +13,9 @@ authors = [{ name = "Lennert De Smet" }]
 requires-python = ">=3.12"
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = [
@@ -36,6 +39,10 @@ examples = [
 
 [project.urls]
 Repository = "https://github.com/LennertDeSmet/rebayes"
+Issues = "https://github.com/LennertDeSmet/rebayes/issues"
+
+[tool.hatch.build.targets.sdist]
+only-include = ["rebayes", "tests", "examples"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["rebayes"]

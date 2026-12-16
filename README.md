@@ -16,13 +16,13 @@ rebayes requires Python 3.12 or later. We recommend
 To use rebayes in your own project:
 
 ```bash
-uv add git+https://github.com/LennertDeSmet/rebayes --tag v0.2.5
+uv add rebayes
 ```
 
 or, with pip:
 
 ```bash
-pip install git+https://github.com/LennertDeSmet/rebayes@v0.2.5
+pip install rebayes
 ```
 
 To work on rebayes or run the examples in the exact environment we tested with:
@@ -108,20 +108,20 @@ print(solutions.weight.exp())
 
 ## More examples
 
-The [examples](examples/) folder covers the rest of the library:
+The [examples](https://github.com/LennertDeSmet/rebayes/tree/v0.2.5.post1/examples/) folder covers the rest of the library:
 
 | Example | Shows |
 |---|---|
-| [n_queens.py](examples/n_queens.py) | The full N-queens model: exact and Monte Carlo marginals, conditionals, top-k |
-| [vi_n_queens.py](examples/vi_n_queens.py) | Variational inference with a relaxed model, trained through a `Conduit` |
-| [burglary.py](examples/burglary.py) | Pearl's burglary network, written with Boolean constraints and as a plain Bayesian network |
-| [asia.py](examples/asia.py) | The Asia network with a deterministic logical node |
-| [sudoku.py](examples/sudoku.py) | Sudoku as a constrained model over cell–value variables |
-| [mmap.py](examples/mmap.py), [mmap_cm.py](examples/mmap_cm.py) | Marginal MAP with the max-product semiring |
-| [vi.py](examples/vi.py) | A minimal variational inference loop |
-| [visudo/](examples/visudo/) | Visual sudoku: neural perception with logical constraints |
-| [cancer.ipynb](examples/cancer.ipynb) | Inference in a mixed discrete–continuous model |
-| [iris.ipynb](examples/iris.ipynb), [titanic.ipynb](examples/titanic.ipynb) | Learning model parameters from data |
+| [n_queens.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/n_queens.py) | The full N-queens model: exact and Monte Carlo marginals, conditionals, top-k |
+| [vi_n_queens.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/vi_n_queens.py) | Variational inference with a relaxed model, trained through a `Conduit` |
+| [burglary.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/burglary.py) | Pearl's burglary network, written with Boolean constraints and as a plain Bayesian network |
+| [asia.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/asia.py) | The Asia network with a deterministic logical node |
+| [sudoku.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/sudoku.py) | Sudoku as a constrained model over cell–value variables |
+| [mmap.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/mmap.py), [mmap_cm.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/mmap_cm.py) | Marginal MAP with the max-product semiring |
+| [vi.py](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/vi.py) | A minimal variational inference loop |
+| [visudo/](https://github.com/LennertDeSmet/rebayes/tree/v0.2.5.post1/examples/visudo/) | Visual sudoku: neural perception with logical constraints |
+| [cancer.ipynb](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/cancer.ipynb) | Inference in a mixed discrete–continuous model |
+| [iris.ipynb](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/iris.ipynb), [titanic.ipynb](https://github.com/LennertDeSmet/rebayes/blob/v0.2.5.post1/examples/titanic.ipynb) | Learning model parameters from data |
 
 Run any script with `uv run python examples/<name>.py`. The notebooks need the
 `examples` extra, which `uv sync --all-extras` installs.
@@ -145,4 +145,4 @@ If you use rebayes in your work, please cite:
 
 ## License
 
-rebayes is released under the [Apache License 2.0](LICENSE).
+rebayes is released under the [Apache License 2.0](https://github.com/LennertDeSmet/rebayes/blob/main/LICENSE).
